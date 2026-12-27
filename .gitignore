@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+backend/.keras/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Datasets & large artifacts (keep dataset structure tracked via .gitkeep)
+dataset/*.zip
+dataset/Training/*
+dataset/Testing/*
+!dataset/Training/.gitkeep
+!dataset/Testing/.gitkeep
+
+# Temporary outputs (track the trained model & real evaluation JSONs for deployment)
+backend/saved_models/*.h5
+!backend/saved_models/neuroscan_cnn.keras
+!backend/saved_models/.gitkeep
+!backend/outputs/*.json
+!backend/outputs/.gitkeep
+
+# Environment / OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

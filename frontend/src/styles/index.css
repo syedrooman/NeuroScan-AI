@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #F7F7F4;
+    color: #343D39;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.015em;
+  }
+
+  * {
+    border-color: #E5E6E0;
+  }
+}
+
+@layer components {
+  .ns-card {
+    @apply bg-white border border-hairline rounded-card shadow-subtle;
+  }
+
+  .ns-card-muted {
+    @apply bg-stone border border-hairline rounded-card;
+  }
+
+  .ns-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-control bg-eucalyptus px-4 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-eucalyptus-dark disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .ns-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-control border border-hairline bg-white px-4 py-2.5 text-sm font-medium text-graphite transition-colors duration-150 hover:bg-stone disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .ns-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-control px-3 py-2 text-sm font-medium text-graphite-muted transition-colors duration-150 hover:bg-stone hover:text-graphite disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .ns-badge {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+
+  .ns-label {
+    @apply text-xs font-medium uppercase tracking-wider text-graphite-subtle;
+  }
+}
+
+/* Subtle refined scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F7F4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DCE3DC;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C4CBBF;
+}

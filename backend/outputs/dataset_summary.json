@@ -1,0 +1,38 @@
+{
+  "present": true,
+  "total_images": 7200,
+  "training_total": 5600,
+  "testing_total": 1600,
+  "training_counts": {
+    "Glioma": 1400,
+    "Meningioma": 1400,
+    "Pituitary": 1400,
+    "No Tumor": 1400
+  },
+  "testing_counts": {
+    "Glioma": 400,
+    "Meningioma": 400,
+    "Pituitary": 400,
+    "No Tumor": 400
+  },
+  "formats": {
+    "JPEG": 7196,
+    "PNG": 4
+  },
+  "corrupted_count": 0,
+  "corrupted_files": [],
+  "duplicate_count": 187,
+  "train_duplicates": 171,
+  "test_duplicates": 16,
+  "train_test_overlap_count": 0,
+  "class_imbalance_ratio": 1.0,
+  "dimension_stats": {
+    "min_width": 150,
+    "max_width": 1375,
+    "median_width": 512,
+    "min_height": 167,
+    "max_height": 1446,
+    "median_height": 512
+  },
+  "notes": "No exact MD5 overlap detected between Training and Testing splits."
+}
